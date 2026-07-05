@@ -1,101 +1,203 @@
+<!-- ========================================================= -->
+<!--            PRABHAT KUMAR CHAURASIA GITHUB PROFILE         -->
+<!-- ========================================================= -->
+
 <h1 align="center">
-Hi 👋, I'm Prabhat Kumar Chaurasia
+  Hi 👋, I'm Prabhat Kumar Chaurasia
 </h1>
 
 <h3 align="center">
-Software Developer • DevOps Enthusiast • Python Learner 🚀
+🚀 Building Secure & Scalable Applications 🚀
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Software+Developer;DevOps+Enthusiast;Python+Developer;React+Developer;Always+Learning+Something+New..." />
+Software Developer • DevOps Enthusiast • React Developer • Python Learner
+</p>
+
+<p align="center">
+
+<a href="https://github.com/Pprabhatc">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/mrprabhat22/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://mr-prabhat22.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="mailto:Chaurasiaprabhat42@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/Mr_prabhat22/">
+<img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&center=true&vCenter=true&width=700&color=00E7FF&lines=Software+Developer;React+Developer;DevOps+Enthusiast;Python+Learner;Always+Learning+New+Things..." />
+
 </p>
 
 ---
 
 # 💫 About Me
 
-- 🎓 B.Tech Student
-- 💻 Passionate about Software Development
-- 🌐 React + Tailwind CSS Developer
-- 🐍 Learning Python & DSA
-- ⚙️ Interested in DevOps & Cloud
-- 🛡️ Building Security Projects
-- 🚀 Currently working on exciting projects
+<img align="right" width="330" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+
+🎓 B.Tech Student (2027)
+
+🏫 Don Bosco Institute of Technology
+
+💻 Passionate about Software Development
+
+🌐 Building Modern Web Applications
+
+🐍 Learning Python & DSA
+
+⚙️ Exploring DevOps, Docker, AWS & GitHub Actions
+
+🛡️ Interested in Cyber Security
+
+🚀 Love building secure and scalable applications
+
+🌱 Always learning something new every day.
 
 ---
 
-# 🌐 Connect With Me
+# 🚀 Current Focus
 
-<p align="left">
+- 📚 Solving DSA Problems on LeetCode
+- 🛡 Building NeuroShield IDS
+- ☁ Learning AWS
+- 🐳 Learning Docker
+- ⚙ Exploring GitHub Actions
+- 💻 Improving Full Stack Skills
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+---
 
-<a href="https://linkedin.com/in/YOUR_LINK">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-</a>
+# 🛠 Tech Stack
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
+## 👨‍💻 Programming Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=java,python,javascript"/>
 
 </p>
 
 ---
 
-# 💻 Tech Stack
+## 🌐 Frontend
 
-<p align="center">
+<p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,python,java,mysql,git,github,vscode,eclipse,linux,docker,aws&perline=8" />
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind"/>
 
 </p>
 
 ---
 
-# 🚀 Featured Projects
+## ⚙ DevOps
 
-## 🛡️ NeuroShield IDS
+<p>
 
-AI Powered Intrusion Detection System
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker,aws"/>
 
-✔ Machine Learning
-
-✔ Network Security
-
-✔ Flask
-
-✔ Python
+</p>
 
 ---
 
-## 🌐 Portfolio Website
+## 🗄 Database
 
-Modern Animated Portfolio
+<p>
+
+<img src="https://skillicons.dev/icons?i=mysql"/>
+
+</p>
+
+---
+
+# 📂 Featured Projects
+
+## 🛡 NeuroShield IDS
+
+> AI Powered Intrusion Detection System
+
+### Features
+
+- Network Traffic Analysis
+- Attack Detection
+- Machine Learning Based Detection
+- Secure Monitoring
+
+### Tech Stack
+
+Python
+
+Machine Learning
+
+Flask
+
+Cyber Security
+
+---
+
+## 🌐 Personal Portfolio
+
+Modern Portfolio built using
 
 - React
 - Tailwind CSS
 - Framer Motion
 
+Live Demo
+
+➡️ https://mr-prabhat22.vercel.app/
+
 ---
 
-## ⚙️ DevOps CI/CD Project
+## ⚙ CI/CD Deployment Project
+
+Tech Used
 
 - Docker
 - GitHub Actions
-- Deployment
 - Linux
+- Deployment Automation
 
 ---
 
-# 📊 GitHub Stats
+# 🎯 2026 Goals
+
+✅ Master Python
+
+✅ Improve DSA
+
+✅ Learn AWS
+
+✅ Learn GitHub Actions
+
+✅ Build More Open Source Projects
+
+✅ Crack Software Engineering Internship
+
+---
+
+# 📊 GitHub Analytics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Pprabhatc&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pprabhatc&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
@@ -104,9 +206,7 @@ Modern Animated Portfolio
 # 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://streak-stats.demolab.com?user=Pprabhatc&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -114,9 +214,7 @@ Modern Animated Portfolio
 # 🏆 GitHub Trophies
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&margin-w=15"/>
-
+<img src="https://github-profile-trophy.vercel.app/?username=Pprabhatc&theme=tokyonight&no-frame=true&row=1&column=7"/>
 </p>
 
 ---
@@ -124,18 +222,50 @@ Modern Animated Portfolio
 # 📈 Contribution Graph
 
 <p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pprabhatc&theme=tokyo-night&hide_border=true"/>
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+---
+
+# 💻 Coding Profiles
+
+<p align="center">
+
+<a href="https://leetcode.com/u/Mr_prabhat22/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Pprabhatc">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/mrprabhat22/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://mr-prabhat22.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 </p>
 
 ---
 
-# ✍️ Random Dev Quote
+# 🌐 Connect With Me
 
 <p align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+<a href="mailto:Chaurasiaprabhat42@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Pprabhatc">
+<img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/mrprabhat22/">
+<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
 </p>
 
@@ -143,26 +273,71 @@ Modern Animated Portfolio
 
 # 🐍 Contribution Snake
 
+> **Enable the GitHub Actions workflow (`snake.yml`) to generate this automatically.**
+
 <p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-
+<img src="https://raw.githubusercontent.com/Pprabhatc/Pprabhatc/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
 </p>
 
 ---
 
-# 👀 Visitors
+# 📊 Profile Views
 
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=00bfff&style=for-the-badge"/>
-
+<img src="https://komarev.com/ghpvc/?username=Pprabhatc&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 </p>
+
+---
+
+# ✍️ Random Developer Quote
+
+<p align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+</p>
+
+---
+
+# 🚀 What I'm Currently Working On
+
+- 🛡️ Enhancing **NeuroShield IDS**
+- ☁️ Learning **AWS Cloud**
+- ⚙️ Practicing **GitHub Actions**
+- 🐳 Building projects with **Docker**
+- 💻 Solving **LeetCode DSA**
+- 🌐 Improving my **React Portfolio**
+
+---
+
+# 🎯 2026 Roadmap
+
+```text
+✅ Master Python
+✅ 500+ LeetCode Problems
+✅ AWS Cloud Practitioner
+✅ Docker + GitHub Actions
+⬜ Kubernetes
+⬜ Jenkins
+⬜ Deploy Full Stack Projects
+⬜ Contribute to Open Source
+⬜ Crack a Software Engineering Internship
+```
+
+---
+
+# 💡 Motto
+
+> **"Code. Learn. Build. Repeat."**
 
 ---
 
 <h3 align="center">
-
-⭐ Thanks for visiting my profile ⭐
-
+⭐ Thanks for visiting my profile! ⭐
 </h3>
+
+<p align="center">
+If you like my work, consider giving a ⭐ to my repositories.
+</p>
+
+<p align="center">
+Happy Coding! 🚀
+</p>
